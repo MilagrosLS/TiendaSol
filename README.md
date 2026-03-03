@@ -1,4 +1,4 @@
-# Guía de Despliegue – Entrega 4
+# Guía de Despliegue 
 
 ## Base de Datos - MongoDB Atlas
 
@@ -58,4 +58,4 @@ El frontend usa VITE_API_URL para comunicarse con la API de render.
 
 El backend debe permitir el dominio del frontend mediante la variable VITE_API_URL
 
-Dominio: https://tiendasol10.netlify.app/
+**Dominio**: https://tiendasol10.netlify.app/
